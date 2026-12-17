@@ -26,7 +26,8 @@ export const Watermark: React.FC<{ light: number }> = ({ light }) => {
           height: 64,
           filter: `brightness(${1 - light})`,
           opacity: 0.9,
-          scale: 3
+          scale: 2,
+          translate: "0.1px -1488.4px"
         }}
       />
       <div style={{ fontFamily: FONT, fontWeight: 600, fontSize: 36, color: ink, opacity: 0.9 }}>{WEB}</div>
@@ -49,11 +50,12 @@ export const TitleCover: React.FC = () => {
           background: `linear-gradient(180deg, ${COLORS.coverTint}f2 0%, ${COLORS.coverTint}b3 30%, ${COLORS.coverTint}33 55%, transparent 72%)`,
         }}
       />
-      <div style={{ position: "absolute", top: 300, left: 70, right: 70, display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
+      <div style={{ position: "absolute", top: 262, left: 70, right: 70, display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
         <div
           style={{
             fontFamily: TITLE_FONT,
-            fontSize: 150,
+            fontSize: 100,
+            whiteSpace: "pre-line",
             lineHeight: 0.98,
             color: COLORS.white,
             textTransform: "uppercase",
@@ -64,7 +66,7 @@ export const TitleCover: React.FC = () => {
         >
           {COVER.title}
         </div>
-        <div style={{ marginTop: 46, transform: "rotate(-3deg)" }}>
+        <div style={{ marginTop: 34, transform: "rotate(-3deg)" }}>
           <span
             style={{
               fontFamily: FONT,

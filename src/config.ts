@@ -76,6 +76,6 @@ export const LOGO = {
   flux: "logo flux/logo-flux-putih-2048x782.png",
   nocola: "logo nocola/Nocola-2025-Logo-Style-2-wh.png",
 };
-export const WEB = "nocola.co.id";
+export const WEB = "www.nocola.co.id";
 // Cover judul di awal video; durasi dalam frame (30 = 1 detik), memudar di frame terakhir.
-export const COVER = { title: "Mesin Panas Jam 2 Pagi", subtitle: "Siapa yang Tahu?", frames: 30, fade: 8 };
+export const COVER = { title: "Satpam mesin 24/7\nTanpa tidur!", subtitle: "Rahasia IoT bikin pabrik anti error", frames: 30, fade: 8 };

@@ -81,7 +81,15 @@ const blend = (a: string, b: string, t: number) => new Color(a).lerp(new Color(b
 export const Stage: React.FC<{ shot: Shot; day: number; children: React.ReactNode }> = ({ shot, day, children }) => {
   const { width, height } = useVideoConfig();
   return (
-    <ThreeCanvas width={width} height={height} shadows="percentage" gl={{ antialias: true, alpha: true }}>
+    <ThreeCanvas
+      width={width}
+      height={height}
+      shadows="percentage"
+      gl={{ antialias: true, alpha: true }}
+      style={{
+        translate: "-1px 0px"
+      }}
+    >
       <Camera shot={shot} />
       <Environment intensity={mix(0.17, 0.55, day)} />
       <hemisphereLight color={blend("#7f9bff", "#fff2e0", day)} groundColor="#1a2238" intensity={mix(0.5, 0.9, day)} />
