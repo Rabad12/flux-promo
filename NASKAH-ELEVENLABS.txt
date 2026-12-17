@@ -1,0 +1,73 @@
+NASKAH NARATOR FLUX UNTUK ELEVENLABS
+Model: Eleven v3 (tag dalam kurung siku hanya dibaca sebagai arahan di model ini)
+Stability: Natural
+
+"ha-pe" dan "klaud" sengaja ditulis sesuai bunyinya.
+Kalau "Flux" terbaca "fluks", ganti jadi "Flaks".
+
+
+==================================================
+VERSI A: SEKALI COPAS
+Simpan sebagai: public\audio\narator.mp3
+Salin semua teks di bawah garis ini sampai garis berikutnya.
+==================================================
+
+[calm] [mysterious] Jam dua pagi. Satu mesin... mulai panas.
+
+[long pause]
+
+[worried] Suhunya terus naik... tapi tidak ada yang tahu.
+
+[long pause]
+
+[serious] Paginya... produksi berhenti.
+
+[long pause]
+
+[confident] Sekarang, putar ulang... dengan Flux.
+
+[long pause]
+
+[warm] Flux Box membaca data mesin, mengirimnya ke klaud, dan menampilkannya di satu layar.
+
+[long pause]
+
+[serious] Begitu lewat batas, alarm masuk ke ha-pe Anda.
+
+[long pause]
+
+[relieved] Masalah ketahuan... SEBELUM jadi kerusakan besar.
+
+[long pause]
+
+[warm] [friendly] Flux. [short pause] Konsultasi sekarang.
+
+
+==================================================
+VERSI B: PER SCENE
+Satu kali generate per bagian, simpan dengan nama yang tertulis.
+==================================================
+
+--- vo-01.mp3 ---
+[calm] [mysterious] Jam dua pagi. Satu mesin... mulai panas.
+
+--- vo-02.mp3 ---
+[worried] Suhunya terus naik... tapi tidak ada yang tahu.
+
+--- vo-03.mp3 ---
+[serious] Paginya... produksi berhenti.
+
+--- vo-04.mp3 ---
+[confident] Sekarang, putar ulang... dengan Flux.
+
+--- vo-05.mp3 ---
+[warm] Flux Box membaca data mesin, mengirimnya ke klaud, dan menampilkannya di satu layar.
+
+--- vo-06.mp3 ---
+[serious] Begitu lewat batas, alarm masuk ke ha-pe Anda.
+
+--- vo-07.mp3 ---
+[relieved] Masalah ketahuan... SEBELUM jadi kerusakan besar.
+
+--- vo-08.mp3 ---
+[warm] [friendly] Flux. [short pause] Konsultasi sekarang.
